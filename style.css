@@ -1,0 +1,91 @@
+@font-face {
+  font-family: 'Mojangles';
+  src: url('https://db.onlinewebfonts.com/t/939885239a039759efdf9911e809315d.woff2') format('woff2');
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+  font-family: 'Mojangles', Arial, sans-serif;
+  transition: background 1s linear;
+}
+
+canvas {
+  display: block;
+  margin: auto;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 50px rgba(0, 0, 0, 0.5);
+}
+
+#loginUI, #modeSelection {
+  position: absolute;
+  z-index: 10;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.85);
+  padding: 40px;
+  border-radius: 15px;
+  border: 1px solid #004d00;
+  box-shadow: 0 0 20px rgba(0, 255, 0, 0.1);
+}
+
+#modeSelection {
+    display: none;
+}
+
+h2 { color: #00ff00; margin-bottom: 20px; font-size: 24px; }
+
+#usernameInput {
+  padding: 12px 25px;
+  font-size: 18px;
+  outline: none;
+  border-radius: 8px;
+  border: 2px solid #003300;
+  background: linear-gradient(135deg, #001a00 0%, #000000 100%);
+  color: #00ff00;
+  transition: all 0.4s ease;
+  box-shadow: 0 0 5px #004d00;
+  text-align: center;
+  font-family: 'Mojangles', Arial, sans-serif;
+  margin-bottom: 20px;
+}
+
+.btn {
+  margin: 10px;
+  padding: 15px 30px;
+  background: #004d00;
+  color: white;
+  border: 1px solid #00ff00;
+  cursor: pointer;
+  border-radius: 5px;
+  font-family: 'Mojangles', Arial, sans-serif;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+    background: #008000;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00ff00;
+}
+
+#resultBox {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 60px;
+  color: white;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 40px 80px;
+  border-radius: 20px;
+  display: none;
+  text-align: center;
+  font-family: 'Mojangles', Arial, sans-serif;
+  z-index: 20;
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solo Pixel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loginUI">
+    <h2>SOLO PIXEL</h2>
+    <input type="text" id="usernameInput" placeholder="Enter Username..." maxlength="12">
+    <br>
+    <button class="btn" onclick="showModes()">Continue</button>
+</div>
+
+<div id="modeSelection">
+    <h2>SELECT GAME MODE</h2>
+    <button class="btn" onclick="startBedwars()">BEDWARS</button>
+    <button class="btn" onclick="startPvP()">PVP DUEL</button>
+</div>
+
+<canvas id="gameCanvas" width="900" height="500" style="display:none"></canvas>
+<div id="resultBox"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
