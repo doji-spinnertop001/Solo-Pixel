@@ -156,6 +156,7 @@ function runBedwars() {
             }
         }
     }
+    
 
     class Platform {
         constructor(x, y, w, h, color="#654321") {
@@ -551,6 +552,11 @@ function runPvP() {
     player.isHuman = true;
     player.name = playerName;
     let blocks = [];
+    
+    window.player = player;
+    window.players = players;
+    window.blocks = blocks;
+
 
     function placeBlock(p, isBot = false, customX, customY) { 
         const size = 20;
